@@ -1,0 +1,2190 @@
+<!DOCTYPE html>
+<!-- الخطوة 5: الفيديو والصور الحقيقية + التفاعل (js/main.js) -->
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>مجموعة لجين التجارية</title>
+    <meta
+      name="description"
+      content="مجموعة لجين التجارية (Lujeen Commercial Group):
+    شركة معتمدة من البلدية لتأجير حاويات النظافة والهدم في جدة ومكة وتبوك وعسير
+    والمدينة المنورة. احصل على عقد نظافة موثّق بخطوات واضحة."
+    />
+    <link rel="icon" type="image/png" href="assets/img/logo.png" />
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="shortcut icon" href="images/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Noto+Kufi+Arabic:wght@600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- 1) الشريط العلوي -->
+    <header class="site-header">
+      <a class="brand" href="#top"
+        ><img
+          src="assets/img/logo.png"
+          alt="مجموعة لجين التجارية – Lujeen Commercial Group"
+          width="451"
+          height="118"
+      /></a>
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <a href="#about">من نحن</a>
+        <a href="#services">خدماتنا</a>
+        <a href="#prices">الأسعار</a>
+        <a href="#media">حاوياتنا</a>
+        <a href="#branches">فروعنا</a>
+        <a href="#faq">الأسئلة</a>
+        <a href="#request">كيف تتعاقد</a>
+        <a href="#notes">الملاحظات</a>
+        <a href="#reviews">آراء العملاء</a>
+      </nav>
+      <a class="btn btn--primary" href="#inquiries">اطلب عقد نظافة</a>
+    </header>
+
+    <main id="top">
+      <!-- 2) الواجهة الرئيسية -->
+      <section class="hero">
+        <div class="hero__text">
+          <h1>نُعيد للمكان نقاءه… بخبرة تمتد لثلاثة عقود</h1>
+          <p>
+            مجموعة لجين التجارية، شريكك المعتمد من البلدية في تأجير حاويات
+            النظافة والهدم، من جدة إلى مختلف مناطق المملكة.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#request">اطلب عقد نظافة</a>
+            <a
+              class="btn btn--ghost"
+              href="https://wa.me/966515111111"
+              target="_blank"
+              rel="noopener"
+              >تواصل عبر واتساب</a
+            >
+          </div>
+        </div>
+        <!-- الفيديو التعريفي: بيتحمّل لما العميل يضغط تشغيل (preload="none") عشان الصفحة تفضل سريعة -->
+        <div class="hero__media">
+          <video
+            id="promo"
+            controls
+            preload="none"
+            playsinline
+            poster="assets/img/poster.jpg"
+          >
+            <source src="assets/video/promo.mp4" type="video/mp4" />
+            متصفحك لا يدعم تشغيل الفيديو.
+          </video>
+          <button
+            class="video-play"
+            type="button"
+            hidden
+            aria-label="شغّل الفيديو التعريفي للشركة"
+          >
+            <svg viewBox="0 0 64 64" width="72" height="72" aria-hidden="true">
+              <circle cx="32" cy="32" r="30" fill="#1EB4DC" />
+              <path d="M26 20 L46 32 L26 44 Z" fill="#00146E" />
+            </svg>
+            <span>شاهد فيديو الشركة</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 3) الأرقام (data-count للعدّاد المتحرك لاحقاً بـ JS) -->
+      <section class="stats" aria-label="أرقامنا">
+        <div class="stat">
+          <span class="stat__num" data-count="30">30</span
+          ><span class="stat__label">عاماً من الخبرة</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="1000">+1000</span
+          ><span class="stat__label">عقد نظافة وهدم</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="6">6</span
+          ><span class="stat__label">مناطق نخدمها</span>
+        </div>
+      </section>
+      <!-- 4) من نحن -->
+      <section id="about" class="section about">
+        <div class="about-text">
+          <h2>من نحن</h2>
+          <p>
+            على مدى أكثر من ثلاثين عاماً، رسّخت مجموعة لجين التجارية مكانتها
+            شريكاً موثوقاً في خدمات النظافة وحاويات الهدم. بقيادة المدير العام
+            مازن بن حسن بن صالح بن فقيها، نجمع بين عراقة الخبرة ودقة التنظيم،
+            عبر فرق ميدانية متمرّسة، وتنظيف يومي للحاويات، وخدمة عملاء ترافقكم
+            باستمرار.
+          </p>
+          <p>
+            ولأننا شركة معتمدة لدى البلدية، نمنحكم تجربة تعاقد سلسة؛ من استقبال
+            طلبكم حتى اعتماد عقد النظافة الموثّق اللازم لتجديد رخصة منشأتكم، مع
+            توفير حاويات مخصّصة لأعمال الهدم والتكسير. راحتكم تبدأ معنا، ونظافة
+            المكان مسؤوليتنا.
+          </p>
+        </div>
+
+        <div class="about-gallery">
+          <div class="about-stage">
+            <img
+              src="assets/img/about-1.jpg"
+              alt="حاوية دمار 20 ياردة بتأجير مرن"
+              class="is-active"
+            />
+            <img
+              src="assets/img/about-2.jpg"
+              alt="حاويات مخلفات الهدم والبناء في موقع العمل"
+            />
+            <img src="assets/img/about-3.jpg" alt="رفع مخلفات ترميم المنازل" />
+            <img
+              src="assets/img/about-4.jpg"
+              alt="سيارة جمع النفايات وعمال النظافة"
+            />
+            <img
+              src="assets/img/about-5.jpg"
+              alt="حاويات بأنواع مختلفة لنظافة المنشآت"
+            />
+            <img src="assets/img/about-6.jpg" alt="استبدال الحاويات الممتلئة" />
+          </div>
+          <div class="about-thumbs">
+            <button
+              type="button"
+              aria-label="صورة 1: حاوية دمار 20 ياردة بتأجير مرن"
+              aria-current="true"
+            >
+              <img src="assets/img/about-1.jpg" alt="" />
+            </button>
+            <button
+              type="button"
+              aria-label="صورة 2: حاويات مخلفات الهدم والبناء في موقع العمل"
+            >
+              <img src="assets/img/about-2.jpg" alt="" />
+            </button>
+            <button type="button" aria-label="صورة 3: رفع مخلفات ترميم المنازل">
+              <img src="assets/img/about-3.jpg" alt="" />
+            </button>
+            <button
+              type="button"
+              aria-label="صورة 4: سيارة جمع النفايات وعمال النظافة"
+            >
+              <img src="assets/img/about-4.jpg" alt="" />
+            </button>
+            <button
+              type="button"
+              aria-label="صورة 5: حاويات بأنواع مختلفة لنظافة المنشآت"
+            >
+              <img src="assets/img/about-5.jpg" alt="" />
+            </button>
+            <button
+              type="button"
+              aria-label="صورة 6: استبدال الحاويات الممتلئة"
+            >
+              <img src="assets/img/about-6.jpg" alt="" />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Promise Section -->
+      <section class="promise-section" id="promise">
+        <div class="promise-card">
+          <div class="promise-image">
+            <img
+              src="assets/img/image.webp"
+              alt="هوية مجموعة لجين التجارية"
+              loading="lazy"
+            />
+            <div class="promise-image-overlay"></div>
+          </div>
+
+          <div class="promise-content">
+            <div class="promise-eyebrow">
+              <span></span>
+              مجموعة لجين التجارية
+              <span></span>
+            </div>
+
+            <h2>وعد لجين</h2>
+
+            <div class="promise-divider"></div>
+
+            <h3>
+              ثقتكم مسؤوليتنا،
+              <span>وجودة خدمتنا وعدنا.</span>
+            </h3>
+
+            <p class="promise-description">
+              نلتزم في مجموعة لجين التجارية بتقديم حلول موثوقة في خدمات الحاويات
+              وإدارة المخلفات، ونسعى دائمًا لأن نكون عند حسن ظن عملائنا.
+            </p>
+
+            <div class="promise-signature">لجين... نلتزم بما نعد</div>
+
+            <div class="promise-values">
+              <span>الجودة</span>
+              <i></i>
+              <span>الثقة</span>
+              <i></i>
+              <span>الالتزام</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End Promise Section -->
+
+      <!-- 5) الخدمات -->
+      <section id="services" class="section">
+        <h2>خدماتنا</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>حاويات النظافة</h3>
+            <p>
+              للنفايات والقمامة، للمحلات والشركات والمؤسسات، مع تنظيف يومي
+              للحاويات.
+            </p>
+          </article>
+          <article class="card">
+            <h3>حاويات الهدم والدمار</h3>
+            <p>
+              لمخلفات الهدم والتكسير والبناء والسيراميك، بتنسيق مباشر مع مندوب
+              كل فرع.
+            </p>
+          </article>
+          <article class="card">
+            <h3>مكافحة الحشرات</h3>
+            <p>عقود مكافحة حشرات لحماية منشأتك وراحة عملائك.</p>
+          </article>
+          <article class="card">
+            <h3>موسم الحج</h3>
+            <p>عقود نظافة خاصة بموسم الحج لخدمة ضيوف الرحمن.</p>
+          </article>
+          <article class="card">
+            <h3>المكابس الكبيرة</h3>
+            <p>مكابس نفايات بأحجام كبيرة تصل إلى 22 ياردة وأكثر.</p>
+          </article>
+          <article class="card">
+            <h3>عقود وفواتير متكاملة</h3>
+            <p>
+              عقود ورقية وإلكترونية، فواتير ضريبية، سندات، وعروض أسعار للشركات.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 6) الأسعار: جداول ثابتة الآن، وفي الخطوة 6 يحوّلها JS إلى تبويبات -->
+
+      <section id="prices" class="section prices-section" dir="rtl">
+        <div class="prices-heading">
+          <span class="section-eyebrow">LUJEEN SERVICES</span>
+          <h2>باقاتنا وأسعارنا</h2>
+          <p>
+            حلول متكاملة لإدارة حاويات المخلفات والنظافة في المملكة العربية
+            السعودية
+          </p>
+          <span class="heading-line"></span>
+        </div>
+
+        <div class="prices-grid">
+          <!-- جدة -->
+          <div class="price-group" data-city="jeddah">
+            <div class="price-card-header">
+              <span class="city-icon">01</span>
+              <h3>جدة</h3>
+              <span class="city-label">JEDDAH</span>
+            </div>
+
+            <div class="starting-price">
+              <span>تبدأ الأسعار من</span>
+              <div class="price-values">
+                <span class="old-price">3,250 ر.س</span>
+                <strong class="new-price">3000 <small>ر.س</small></strong>
+              </div>
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>نوع الحاوية</th>
+                  <th>السعر</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>2 ياردة</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">3250 ر.س</span>
+                      <strong class="new-price">3000 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>4 ياردة</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">4,200 ر.س</span>
+                      <strong class="new-price">4000 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>6 ياردة</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">6,300 ر.س</span>
+                      <strong class="new-price">6000 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- مكة المكرمة -->
+          <div class="price-group" data-city="makkah">
+            <div class="price-card-header">
+              <span class="city-icon">02</span>
+              <h3>مكة المكرمة</h3>
+              <span class="city-label">MAKKAH</span>
+            </div>
+
+            <div class="starting-price">
+              <span>تبدأ الأسعار من</span>
+              <div class="price-values">
+                <span class="old-price">2,380 ر.س</span>
+                <strong class="new-price">2070 <small>ر.س</small></strong>
+              </div>
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>نوع الحاوية</th>
+                  <th>السعر</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>2 ياردة</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">2,380 ر.س</span>
+                      <strong class="new-price">2070 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>4 ياردة</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">3,800 ر.س</span>
+                      <strong class="new-price">3500 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>6 ياردة</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">5,750 ر.س</span>
+                      <strong class="new-price">5,520 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- تبوك -->
+          <div class="price-group" data-city="tabuk">
+            <div class="price-card-header">
+              <span class="city-icon">03</span>
+              <h3>تبوك</h3>
+              <span class="city-label">TABUK</span>
+            </div>
+
+            <div class="starting-price">
+              <span>تبدأ الأسعار من</span>
+              <div class="price-values">
+                <span class="old-price">2,300 ر.س</span>
+                <strong class="new-price">2,000 <small>ر.س</small></strong>
+              </div>
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>نوع الحاوية</th>
+                  <th>السعر</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>2 ياردة</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">2,300 ر.س</span>
+                      <strong class="new-price">2,000 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>4 ياردة</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">3,200 ر.س</span>
+                      <strong class="new-price">3,000ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>6 ياردة</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">4,850 ر.س</span>
+                      <strong class="new-price">4,600 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- عسير -->
+          <div class="price-group" data-city="asir">
+            <div class="price-card-header">
+              <span class="city-icon">04</span>
+              <h3>أبها وخميس مشيط</h3>
+              <span class="city-label">ASIR</span>
+            </div>
+
+            <div class="starting-price">
+              <span>تبدأ الأسعار من</span>
+              <div class="price-values">
+                <span class="old-price">1,800 ر.س</span>
+                <strong class="new-price">1,600 <small>ر.س</small></strong>
+              </div>
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>نوع الحاوية</th>
+                  <th>السعر</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>برميل 240 لتر</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">1,800 ر.س</span>
+                      <strong class="new-price">1,600 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>حاوية 360 لتر</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">2,375 ر.س</span>
+                      <strong class="new-price">2,000 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>حاوية 1100 لتر</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">3000 ر.س</span>
+                      <strong class="new-price">2,800 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>حاوية 1300 لتر</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">3,850 ر.س</span>
+                      <strong class="new-price">3,500 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>حاوية 2 ياردة</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">3,900 ر.س</span>
+                      <strong class="new-price">3,600 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>حاوية 4 ياردة</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">5,330 ر.س</span>
+                      <strong class="new-price">5,000 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>حاوية 6 ياردة</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">7,900 ر.س</span>
+                      <strong class="new-price">7,400 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- جازان -->
+          <div class="price-group" data-city="gazan">
+            <div class="price-card-header">
+              <span class="city-icon">05</span>
+              <h3>جازان</h3>
+              <span class="city-label">GAZAN</span>
+            </div>
+
+            <div class="starting-price">
+              <span>تبدأ الأسعار من</span>
+              <div class="price-values">
+                <span class="old-price">2000 ر.س</span>
+                <strong class="new-price">1,800 <small>ر.س</small></strong>
+              </div>
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>نوع الحاوية</th>
+                  <th>السعر</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>برميل 240 لتر</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">2000 ر.س</span>
+                      <strong class="new-price">1,800 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>حاوية 2 ياردة</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">4,500 ر.س</span>
+                      <strong class="new-price">4,140 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>حاوية 4 ياردة</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">7250 ر.س</span>
+                      <strong class="new-price">6,900 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>حاوية 6 ياردة</td>
+                  <td>
+                    <div class="price-values">
+                      <span class="old-price">8,800 ر.س</span>
+                      <strong class="new-price">8,400 ر.س</strong>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- حلول خاصة -->
+        <div class="prices-contact">
+          <div>
+            <span class="contact-tag">CUSTOM SOLUTIONS</span>
+            <h3>حلول خاصة لاحتياجاتك</h3>
+            <p>
+              حاويات الهدم والمكابس الكبيرة: تواصل مع مندوب فرعك للحصول على عرض
+              سعر مناسب.
+            </p>
+          </div>
+          <a href="#branches" class="prices-contact-link"> استكشف فروعنا ← </a>
+        </div>
+
+        <strong class="prices-note">
+          الأسعار الموضحة استرشادية وقابلة للتحديث وفقًا لمتطلبات الخدمة
+          واحتياجات السوق، ويتم تأكيد السعر النهائي عند التعاقد.
+        </strong>
+
+        <strong class="prices-note">
+          جميع الأسعار بالريال السعودي، شاملة الضريبة والخدمة.
+        </strong>
+      </section>
+
+      <!-- 8) معرض الحاويات: الضغط على الصورة يفتحها كبيرة -->
+      <section id="media" class="section cg">
+        <h2>حاوياتنا</h2>
+        <p>اختر نوع الخدمة وتصفّح حاوياتنا.</p>
+        <div class="cg-tabs" role="tablist" aria-label="نوع الحاويات">
+          <button
+            type="button"
+            role="tab"
+            id="cg-tab-1"
+            aria-controls="cg-panel-1"
+            aria-selected="true"
+          >
+            حاويات النظافة
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="cg-tab-2"
+            aria-controls="cg-panel-2"
+            aria-selected="false"
+          >
+            حاويات الهدم والدمار
+          </button>
+        </div>
+        <div
+          class="cg-panel"
+          role="tabpanel"
+          id="cg-panel-1"
+          aria-labelledby="cg-tab-1"
+        >
+          <div class="cg-stage" tabindex="0">
+            <img
+              src="assets/img/containers/container-green-jeddah.jpg"
+              alt="حاوية نظافة خضراء"
+            />
+            <img
+              src="assets/img/containers/container-brown-large.jpg"
+              alt="حاوية بنية كبيرة"
+            />
+            <img
+              src="assets/img/containers/container-l2.jpg"
+              alt="حاوية 2 ياردة"
+            />
+            <img
+              src="assets/img/containers/container-brown-t.jpg"
+              alt="حاوية 6 ياردة"
+            />
+            <img
+              src="assets/img/containers/container-l6.jpg"
+              alt="حاوية بنية مفتوحة"
+            />
+            <img
+              src="assets/img/containers/ooooo.jpg"
+              alt="حاوية بنية مفتوحة"
+            />
+            <button
+              type="button"
+              class="cg-arrow cg-prev"
+              aria-label="الصورة السابقة"
+            >
+              ›
+            </button>
+            <button
+              type="button"
+              class="cg-arrow cg-next"
+              aria-label="الصورة التالية"
+            >
+              ‹
+            </button>
+            <span class="cg-count" dir="ltr"></span>
+          </div>
+          <div class="cg-thumbs"></div>
+        </div>
+        <div
+          class="cg-panel"
+          role="tabpanel"
+          id="cg-panel-2"
+          aria-labelledby="cg-tab-2"
+          hidden
+        >
+          <div class="cg-stage" tabindex="0">
+            <img src="assets/img/demo/demo-1.webp" alt="حاوية نظافة خضراء" />
+            <img src="assets/img/demo/demo-3.webp" alt="حاوية 2 ياردة" />
+            <img src="assets/img/demo/demo-4.webp" alt="حاوية 6 ياردة" />
+            <img src="assets/img/demo/demo-5.webp" alt="حاوية بنية مفتوحة" />
+            <img src="assets/img/demo/demo-6.webp" alt="حاوية بنية" />
+            <button
+              type="button"
+              class="cg-arrow cg-prev"
+              aria-label="الصورة السابقة"
+            >
+              ›
+            </button>
+            <button
+              type="button"
+              class="cg-arrow cg-next"
+              aria-label="الصورة التالية"
+            >
+              ‹
+            </button>
+            <span class="cg-count" dir="ltr"></span>
+          </div>
+          <div class="cg-thumbs"></div>
+        </div>
+      </section>
+
+      <!-- Branches Section -->
+      <section id="branches" class="section branches-section">
+        <div class="branches-heading">
+          <span class="branches-eyebrow">تغطية خدماتنا</span>
+          <h2>فروعنا في المملكة</h2>
+          <p>نخدمكم من خلال فروعنا، ونسعد بتواصلكم مع مندوب الفرع المختص.</p>
+        </div>
+
+        <div class="branches-grid">
+          <!-- Makkah -->
+          <article class="branch-card" data-city="makkah">
+            <div class="branch-top">
+              <div>
+                <span class="branch-number">01 / فرع</span>
+                <h3>مكة المكرمة</h3>
+                <p>خدمات النظافة والهدم</p>
+              </div>
+              <img
+                src="assets/img/makkah.jpeg"
+                alt="شعار أمانة العاصمة المقدسة"
+                class="branch-logo"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="branch-divider"></div>
+
+            <div class="branch-contacts">
+              <span class="branch-contact-title">تواصل مع مندوب الفرع</span>
+
+              <a href="tel:0531179799" class="branch-contact cleaning">
+                <i class="fa-solid fa-trash-can"></i>
+                <span>مندوب النظافة<small>0531179799</small></span>
+                <i class="fa-solid fa-phone branch-phone"></i>
+              </a>
+              <a href="tel:0503642896" class="branch-contact cleaning">
+                <i class="fa-solid fa-trash-can"></i>
+                <span>مندوب النظافة<small>0503642896</small></span>
+                <i class="fa-solid fa-phone branch-phone"></i>
+              </a>
+              <a href="tel:0534451459" class="branch-contact cleaning">
+                <i class="fa-solid fa-trash-can"></i>
+                <span>مندوب النظافة<small>0534451459</small></span>
+                <i class="fa-solid fa-phone branch-phone"></i>
+              </a>
+
+              <a href="tel:+966551999280" class="branch-contact demolition">
+                <i class="fa-solid fa-truck"></i>
+                <span>مندوب الهدم والدمار<small>0551999280</small></span>
+                <i class="fa-solid fa-phone branch-phone"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Jeddah -->
+          <article class="branch-card" data-city="jeddah">
+            <div class="branch-top">
+              <div>
+                <span class="branch-number">02 / فرع</span>
+                <h3>جدة</h3>
+                <p>خدمات النظافة والهدم</p>
+              </div>
+              <img
+                src="assets/img/jeddah.jpeg"
+                alt="شعار أمانة محافظة جدة"
+                class="branch-logo"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="branch-divider"></div>
+
+            <div class="branch-contacts">
+              <span class="branch-contact-title">تواصل مع مندوب الفرع</span>
+
+              <a href="tel:0555092261" class="branch-contact cleaning">
+                <i class="fa-solid fa-trash-can"></i>
+                <span>مندوب النظافة<small>0555092261</small></span>
+                <i class="fa-solid fa-phone branch-phone"></i>
+              </a>
+              <a href="tel:0555672286" class="branch-contact cleaning">
+                <i class="fa-solid fa-trash-can"></i>
+                <span>مندوب النظافة<small>0555672286</small></span>
+                <i class="fa-solid fa-phone branch-phone"></i>
+              </a>
+
+              <a href="tel:+966555256370" class="branch-contact demolition">
+                <i class="fa-solid fa-truck"></i>
+                <span>مندوب الهدم والدمار<small>0555256370</small></span>
+                <i class="fa-solid fa-phone branch-phone"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Tabuk -->
+          <article class="branch-card" data-city="tabuk">
+            <div class="branch-top">
+              <div>
+                <span class="branch-number">03 / فرع</span>
+                <h3>تبوك</h3>
+                <p>خدمات النظافة والهدم</p>
+              </div>
+              <img
+                src="assets/img/tabuk.jpeg"
+                alt="شعار أمانة منطقة تبوك"
+                class="branch-logo"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="branch-divider"></div>
+
+            <div class="branch-contacts">
+              <span class="branch-contact-title">تواصل مع مندوب الفرع</span>
+
+              <a href="tel:0555701225" class="branch-contact cleaning">
+                <i class="fa-solid fa-trash-can"></i>
+                <span>مندوب النظافة<small>0555701225</small></span>
+                <i class="fa-solid fa-phone branch-phone"></i>
+              </a>
+
+              <a href="tel:+966552144419" class="branch-contact demolition">
+                <i class="fa-solid fa-truck"></i>
+                <span>مندوب الهدم والدمار<small>0552144419</small></span>
+                <i class="fa-solid fa-phone branch-phone"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Asir -->
+          <article class="branch-card" data-city="asir">
+            <div class="branch-top">
+              <div>
+                <span class="branch-number">04 / فرع</span>
+                <h3>عسير</h3>
+                <p>أبها وخميس مشيط وأحد رفيدة</p>
+              </div>
+              <img
+                src="assets/img/asir.jpeg"
+                alt="شعار الأمانة المختصة بمنطقة عسير"
+                class="branch-logo"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="branch-divider"></div>
+
+            <div class="branch-contacts">
+              <span class="branch-contact-title">تواصل مع مندوب الفرع</span>
+
+              <a href="tel:0553514280" class="branch-contact cleaning">
+                <i class="fa-solid fa-trash-can"></i>
+                <span>مندوب النظافة<small>0553514280</small></span>
+                <i class="fa-solid fa-phone branch-phone"></i>
+              </a>
+
+              <a href="tel:+966555295879" class="branch-contact demolition">
+                <i class="fa-solid fa-truck"></i>
+                <span>مندوب الهدم والدمار<small>0555295879</small></span>
+                <i class="fa-solid fa-phone branch-phone"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Jazan -->
+          <article class="branch-card" data-city="jazan">
+            <div class="branch-top">
+              <div>
+                <span class="branch-number">05 / فرع</span>
+                <h3>جازان</h3>
+                <p>خدمات النظافة والهدم</p>
+              </div>
+              <img
+                src="assets/img/gazan.jpeg"
+                alt="شعار أمانة منطقة جازان"
+                class="branch-logo"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="branch-divider"></div>
+
+            <div class="branch-contacts">
+              <span class="branch-contact-title">تواصل مع مندوب الفرع</span>
+
+              <a href="tel:0582372766" class="branch-contact cleaning">
+                <i class="fa-solid fa-trash-can"></i>
+                <span>مندوب النظافة<small>0582372766</small></span>
+                <i class="fa-solid fa-phone branch-phone"></i>
+              </a>
+
+              <a href="tel:+966582372766" class="branch-contact demolition">
+                <i class="fa-solid fa-truck"></i>
+                <span>مندوب الهدم والدمار<small>0582372766</small></span>
+                <i class="fa-solid fa-phone branch-phone"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Madinah -->
+          <article class="branch-card" data-city="madinah">
+            <div class="branch-top">
+              <div>
+                <span class="branch-number">06 / فرع</span>
+                <h3>المدينة المنورة</h3>
+                <p>حاويات الهدم والدمار</p>
+              </div>
+              <img
+                src="assets/img/madinah.jpeg"
+                alt="شعار أمانة منطقة المدينة المنورة"
+                class="branch-logo"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="branch-divider"></div>
+
+            <div class="branch-contacts">
+              <span class="branch-contact-title">تواصل مع مندوب الفرع</span>
+
+              <a href="tel:+966531158784" class="branch-contact demolition">
+                <i class="fa-solid fa-truck"></i>
+                <span>مندوب الهدم والدمار<small>0531158784</small></span>
+                <i class="fa-solid fa-phone branch-phone"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- End Branches Section -->
+
+      <!-- 10) الأسئلة الشائعة (details = قائمة منسدلة بدون JS) -->
+
+      <section id="faq" class="section faq-section">
+        <div class="faq-heading">
+          <span class="faq-eyebrow">HELP CENTER</span>
+          <h2>الأسئلة الشائعة</h2>
+          <p>إجابات سريعة على أكثر الاستفسارات شيوعًا حول خدماتنا.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>
+              <span>ما المطلوب لإبرام عقد نظافة؟</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                الموقع، والسجل التجاري أو الرخصة، وصورة المحل من الخارج
+                (اللوحة)، مع نشاط المنشأة ومساحتها لتحديد حجم الحاوية المناسب.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>كيف أجدد عقدي؟</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                أرسل لنا العقد السابق عبر واتساب وسيتولى فريقنا متابعة إجراءات
+                التجديد.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <span>ما هي طريقة الدفع ومدة التعاقد؟</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>يتم سداد قيمة التعاقد مقدمًا، وتكون مدة العقد سنة واحدة.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <span>ما هو البنك المعتمد لتحويل قيمة التعاقد؟</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                - يتم تحويل قيمة التعاقد وفقًا للفرع والمنصة المستخدمة:
+                <br />
+                - عملاء الفروع الأخرى: يتم التحويل إلى الحساب البنكي الخاص
+                بالشركة لدى البنك الأهلي السعودي (SNB)، مع إرسال صورة إيصال
+                التحويل للتأكد من وصول المبلغ واستكمال إجراءات اعتماد الطلب.
+                <br />
+                - عملاء جدة: يتم السداد عبر منصة مدينتي من خلال بنك الرياض، وذلك
+                بعد اعتماد الطلب من قِبل الشركة.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <span
+                >كيف يمكنني تعديل المساحة في العقد بعد إتمام التعاقد في حال
+                اكتشاف خطأ في البيانات المدخلة ؟</span
+              >
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                في حال اكتشاف خطأ في المساحة المسجلة بالعقد بعد إتمام التعاقد،
+                يمكن تعديل البيانات من خلال اتباع الخطوات التالية: 1. الدخول إلى
+                العقد المطلوب تعديله. 2. اختيار «تحديث صورة المرفق الإلكتروني».
+                3. الدخول إلى «تفاصيل الطلب». 4. اختيار «تعديل البيانات» وتصحيح
+                المساحة.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>كيف أرسل شكوى أو ملاحظة؟</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                أرسل موقعك وصورة الحاوية مع تفاصيل الشكوى عبر واتساب، وسيتابعها
+                فريق الفرع المختص.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>ما طرق الدفع المتاحة؟</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>يمكنك الدفع عن طريق التحويل البنكي أو نقدًا مع المندوب.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <span
+                >متى يتم اعتماد الطلب والموافقة عليه بعد تقديمه عبر
+                المنصة؟</span
+              >
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                يتم اعتماد الطلب بعد إتمام تحويل المبلغ المستحق، وإرسال صورة
+                إيصال التحويل، ثم التأكد من وصول المبلغ واعتماده من قِبل الإدارة
+                المالية بالشركة.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>هل الأسعار شاملة الضريبة؟</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>نعم، الأسعار المعلنة شاملة الضريبة والخدمة.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span
+                >من هي الجهة المسؤولة عن حاويات النظافة في المدينة
+                المنورة؟</span
+              >
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                نود التوضيح أن دور مجموعة لجين التجارية في المدينة المنورة يقتصر
+                على استئجار الحاويات المخصصة للنفايات والقيام بأعمال تنظيفها
+                وصيانتها، ولسنا الجهة المسؤولة عن إدارة الحاويات أو إبرام عقود
+                النظافة.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <span>كيف أحصل على حاوية دمار؟</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                تواصل مع مندوب حاويات الدمار في فرعك، وسيزوّدك بالتفاصيل ويساعدك
+                في تقديم الطلب.
+              </p>
+            </div>
+          </details>
+        </div>
+
+        <div class="faq-footer">
+          <p>لم تجد إجابة لسؤالك؟</p>
+          <a href="https://wa.me/966515111111" target="_blank" rel="noopener">
+            تواصل معنا عبر واتساب
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 11) كيف تتعاقد: خطوات واتساب ثم المنصة الحكومية حسب مدينتك -->
+      <section id="request" class="section">
+        <h2>كيف تتعاقد معنا على عقد نظافة؟</h2>
+        <p>خطوات واضحة من أول رسالة حتى اعتماد العقد على المنصة الحكومية.</p>
+
+        <div class="contract">
+          <div class="contract__start">
+            <article class="step-card">
+              <span class="step-card__no">1</span>
+              <h3>راسلنا على واتساب</h3>
+              <p>أرسل لنا البيانات التالية:</p>
+              <ul class="checklist">
+                <li>الموقع</li>
+                <li>السجل التجاري أو الرخصة</li>
+                <li>صورة المحل من الخارج</li>
+                <li>نوع النشاط</li>
+                <li>مساحة المكان</li>
+              </ul>
+              <a
+                class="btn btn--primary"
+                href="https://wa.me/966515111111?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%82%D8%AF%20%D9%85%D8%B9%20%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9%20%D9%84%D8%AC%D9%8A%D9%86%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%B9%D9%82%D8%AF%20%D9%86%D8%B8%D8%A7%D9%81%D8%A9.%20%D8%B3%D8%A3%D8%B1%D8%B3%D9%84%20%D9%84%D9%83%D9%85%3A%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%D8%8C%20%D9%88%D8%A7%D9%84%D8%B3%D8%AC%D9%84%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%B1%D8%AE%D8%B5%D8%A9%D8%8C%20%D9%88%D8%B5%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D9%84%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D8%8C%20%D9%88%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%86%D8%B4%D8%A7%D8%B7%D8%8C%20%D9%88%D9%85%D8%B3%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%86."
+                target="_blank"
+                rel="noopener"
+                >راسلنا الآن على واتساب</a
+              >
+            </article>
+            <article class="step-card">
+              <span class="step-card__no">2</span>
+              <h3>نحدد لك الحاوية والسعر</h3>
+              <p>
+                من خلال البيانات التي ترسلها نحدد لك سعة الحاوية المناسبة والسعر
+                المناسب، وعند موافقتك ننتقل للخطوة التالية.
+              </p>
+            </article>
+          </div>
+
+          <div class="contract__platform" data-platform-tabs>
+            <h3 class="contract__title">
+              <span class="step-card__no">3</span> قدّم طلب التعاقد على المنصة
+              الحكومية
+            </h3>
+
+            <div class="tabs" role="tablist" aria-label="اختر مدينتك">
+              <button
+                type="button"
+                role="tab"
+                id="tab-baladi"
+                aria-controls="panel-baladi"
+              >
+                مكة · تبوك · أبها وخميس مشيط
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="tab-madinati"
+                aria-controls="panel-madinati"
+              >
+                جدة
+              </button>
+            </div>
+
+            <div role="tabpanel" id="panel-baladi" aria-labelledby="tab-baladi">
+              <p class="panel__for">
+                لعملاء مكة وتبوك وأبها وخميس مشيط: عبر منصة
+                <strong>بلدي</strong>
+              </p>
+              <ol class="platform-steps">
+                <li>
+                  افتح منصة بلدي من جوجل.
+                  <a
+                    class="platform-link"
+                    href="https://www.balady.gov.sa/ar"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>الدخول إلى منصة بلدي</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>سجّل الدخول عبر نفاذ.</li>
+                <li>اختر «خدمات التعاقد الإلكترونية».</li>
+                <li>اختر «التعاقدات التجارية».</li>
+                <li>اختر «طلب إنشاء تعاقد رئيسي».</li>
+                <li>
+                  املأ بياناتك: الحي، والموقع، والبلدية، والأمانة، والنشاط،
+                  والمساحة، ورقم السجل التجاري، ورقم الجوال.
+                </li>
+                <li>لا تحدد خانة «جمع من المصدر».</li>
+                <li>في خانة «اختيار الناقل» اختر «مجموعة لجين التجارية».</li>
+                <li>أتمم طلب التعاقد.</li>
+              </ol>
+              <p class="callout">
+                بعد تحويل المبلغ المطلوب إلى حساب الشركة في
+                <strong>البنك الأهلي</strong>، نعتمد لك الطلب على المنصة ونرسله
+                إليك.
+              </p>
+            </div>
+
+            <div
+              role="tabpanel"
+              id="panel-madinati"
+              aria-labelledby="tab-madinati"
+            >
+              <p class="panel__for">
+                لعملاء جدة: عبر منصة <strong>مدينتي</strong>
+              </p>
+              <ol class="platform-steps">
+                <li>
+                  ادخل على منصة مدينتي.
+                  <a
+                    class="platform-link"
+                    href="https://madinati.jeddah.gov.sa/JWMEP/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    الدخول إلى منصة مدينتي ↗
+                  </a>
+                </li>
+                <li>اختر «التعاقدات الإلكترونية» ثم «طلب تعاقد رئيسي».</li>
+                <li>
+                  أدخل نفس البيانات المذكورة في بلدي: الحي، والموقع، والبلدية،
+                  والأمانة، والنشاط، والمساحة، ورقم السجل التجاري، ورقم الجوال.
+                </li>
+                <li>اختر الناقل «مجموعة لجين التجارية».</li>
+              </ol>
+              <p class="callout">
+                بعد الاتفاق معك على السعر نعتمد لك الطلب في المنصة، ثم تسدد
+                المبلغ من خلال المنصة نفسها عبر <strong>بنك الرياض</strong>.
+              </p>
+            </div>
+
+            <p class="contract__diff">
+              الفرق بين المنصتين: في <strong>بلدي</strong> تحوّل المبلغ أولاً ثم
+              نعتمد الطلب، وفي <strong>مدينتي</strong> نعتمد الطلب أولاً ثم تسدد
+              عبر المنصة.
+            </p>
+
+            <div class="guide-videos" aria-labelledby="guide-videos-title">
+              <div class="guide-videos__heading">
+                <span class="guide-videos__eyebrow">VIDEO GUIDES</span>
+                <h4 id="guide-videos-title">
+                  شاهد طريقة تقديم طلبك خطوة بخطوة
+                </h4>
+                <p>
+                  اختر الدليل المناسب لمدينتك، واتبع الخطوات قبل إرسال الطلب.
+                </p>
+              </div>
+              <div class="guide-videos__grid">
+                <article class="guide-video-card">
+                  <div
+                    class="guide-video-card__visual guide-video-card__visual--balady"
+                  >
+                    <img
+                      src="assets/img/balady.png"
+                      alt="شرح تقديم الطلب عبر منصة بلدي"
+                      loading="lazy"
+                    />
+
+                    <a
+                      class="guide-video-card__play"
+                      href="https://youtu.be/9byOpw8LwbI"
+                      target="_blank"
+                      rel="noopener"
+                      aria-label="تشغيل شرح منصة بلدي"
+                      >▶</a
+                    >
+
+                    <span class="guide-video-card__tag">منصة بلدي</span>
+                  </div>
+
+                  <div class="guide-video-card__body">
+                    <h5>شرح تقديم الطلب عبر منصة بلدي</h5>
+
+                    <p>دليل إرشادي لعملاء مكة وتبوك وعسير.</p>
+
+                    <a
+                      class="guide-video-card__link"
+                      data-guide-link="balady"
+                      href="https://www.youtube.com/"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      شاهد الشرح على يوتيوب <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </article>
+                <article class="guide-video-card">
+                  <div
+                    class="guide-video-card__visual guide-video-card__visual--jeddah"
+                  >
+                    <img
+                      src="assets/img/images.jpg"
+                      alt="شرح تقديم الطلب لفرع جدة"
+                      loading="lazy"
+                    />
+
+                    <a
+                      class="guide-video-card__play"
+                      href="https://youtu.be/dx40JhtpTh4"
+                      target="_blank"
+                      rel="noopener"
+                      aria-label="تشغيل فيديو شرح تقديم الطلب لفرع جدة"
+                      >▶</a
+                    >
+
+                    <span class="guide-video-card__tag">فرع جدة</span>
+                  </div>
+
+                  <div class="guide-video-card__body">
+                    <h5>شرح تقديم الطلب لفرع جدة</h5>
+
+                    <p>خطوات تقديم الطلب عبر المنصة المعتمدة لعملاء جدة.</p>
+
+                    <a
+                      class="guide-video-card__link"
+                      data-guide-link="jeddah"
+                      href="https://youtu.be/dx40JhtpTh4"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      شاهد الشرح على يوتيوب <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============================================================
+     قسم الملاحظات — الصقه قبل </main> (أو قبل الفوتر)
+     كل الكلاسات تبدأ بـ nt- والـ id هو notes، فلا يتعارض مع أي قسم
+     ============================================================ -->
+    <section id="notes" class="nt" aria-labelledby="nt-title">
+      <div class="nt__inner">
+        <!-- العمود الأول: العنوان والخطوات -->
+        <div class="nt__intro">
+          <p class="nt__eyebrow">صوتك يصلنا</p>
+          <h2 id="nt-title">ملاحظاتك تهمّنا</h2>
+          <p class="nt__lead">
+            رأيت حاوية تحتاج تنظيفاً أو صيانة؟ أرسل لنا صورتها وموقعها وملاحظتك،
+            وسيتابعها فريق الفرع المختص.
+          </p>
+          <ol class="nt__steps">
+            <li>صوّر الحاوية</li>
+            <li>حدّد موقعها</li>
+            <li>اختر الفرع</li>
+            <li>اكتب ملاحظتك</li>
+          </ol>
+        </div>
+
+        <!-- الفورم -->
+        <form class="nt__form" id="nt-form" novalidate>
+          <div class="nt-progress" aria-hidden="true">
+            <div class="nt-progress__bars"><i></i><i></i><i></i><i></i></div>
+            <span class="nt-progress__text">اكتمل 0 من 4</span>
+          </div>
+
+          <!-- 1) صورة الحاوية -->
+          <div class="nt-field">
+            <span class="nt-label"><b>1</b> صورة الحاوية</span>
+            <label class="nt-drop" for="nt-photo">
+              <input type="file" id="nt-photo" name="photo" accept="image/*" />
+              <span class="nt-drop__icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  width="26"
+                  height="26"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 13v8" />
+                  <path d="m8 17 4-4 4 4" />
+                  <path d="M20 16.58A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25" />
+                </svg>
+              </span>
+              <span class="nt-drop__title"
+                >اسحب الصورة هنا أو اضغط للاختيار</span
+              >
+              <span class="nt-drop__hint"
+                >من الكاميرا أو المعرض • الحد الأقصى 12 ميجابايت</span
+              >
+            </label>
+            <div class="nt-file" hidden>
+              <img alt="معاينة صورة الحاوية" />
+              <div class="nt-file__meta"><strong></strong><span></span></div>
+              <button
+                type="button"
+                class="nt-file__remove"
+                aria-label="إزالة الصورة"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                >
+                  <path d="M18 6 6 18M6 6l12 12" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- 2) الموقع -->
+          <div class="nt-field">
+            <label class="nt-label" for="nt-location"><b>2</b> الموقع</label>
+            <div class="nt-loc">
+              <input
+                type="text"
+                id="nt-location"
+                name="location"
+                placeholder="الصق رابط الموقع أو اكتب الحي والشارع"
+                autocomplete="off"
+              />
+              <button type="button" class="nt-loc__btn" id="nt-geo">
+                <svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                موقعي الحالي
+              </button>
+            </div>
+            <p class="nt-hint" id="nt-geo-status" role="status"></p>
+          </div>
+
+          <!-- 3) الفرع -->
+          <fieldset class="nt-field nt-branch">
+            <legend class="nt-label"><b>3</b> الفرع</legend>
+            <div class="nt-chips">
+              <label class="nt-chip"
+                ><input type="radio" name="branch" value="مكة المكرمة" /><span
+                  >مكة المكرمة</span
+                ></label
+              >
+              <label class="nt-chip"
+                ><input type="radio" name="branch" value="جدة" /><span
+                  >جدة</span
+                ></label
+              >
+              <label class="nt-chip"
+                ><input
+                  type="radio"
+                  name="branch"
+                  value="المدينة المنورة"
+                /><span>المدينة المنورة</span></label
+              >
+              <label class="nt-chip"
+                ><input type="radio" name="branch" value="تبوك" /><span
+                  >تبوك</span
+                ></label
+              >
+              <label class="nt-chip"
+                ><input
+                  type="radio"
+                  name="branch"
+                  value="أبها وخميس مشيط"
+                /><span>أبها وخميس مشيط</span></label
+              >
+            </div>
+          </fieldset>
+
+          <!-- 4) الملاحظة -->
+          <div class="nt-field">
+            <h2>الملاحظات والبلاغات</h2>
+            <p>
+              نسعد باستقبال ملاحظاتكم وبلاغاتكم لتحسين جودة خدماتنا وسرعة
+              الاستجابة لطلباتكم.
+            </p>
+            <label class="nt-label" for="nt-note"><b>4</b> ملاحظتك</label>
+            <textarea
+              id="nt-note"
+              name="note"
+              rows="4"
+              maxlength="600"
+              placeholder="اكتب ملاحظتك بالتفصيل، مثلاً: الحاوية ممتلئة منذ يومين…"
+            ></textarea>
+            <span class="nt-count" aria-hidden="true">0 / 600</span>
+          </div>
+          <p class="nt-error" id="nt-error" role="alert"></p>
+
+          <button type="submit" class="nt-send">
+            <svg
+              viewBox="0 0 24 24"
+              width="22"
+              height="22"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+            </svg>
+            أرسل الملاحظة عبر واتساب
+          </button>
+          <p class="nt-privacy">
+            سيفتح واتساب برسالة جاهزة إلى رقم الشركة. صورتك لا تُرفع إلى أي
+            موقع.
+          </p>
+
+          <div class="nt-done" id="nt-done" role="status" hidden>
+            <strong>✓ تم تجهيز رسالتك</strong>
+            <p id="nt-share-status">
+              أكمل الإرسال من واتساب. وإن أضفت صورة، أرفقها من أيقونة الدبوس 📎
+              داخل المحادثة.
+            </p>
+            <button type="button" class="nt-share" id="nt-share" hidden>
+              أو شارك الصورة مع الرسالة مباشرة
+            </button>
+          </div>
+        </form>
+
+        <!-- معاينة الرسالة (تتحدث لحظياً) -->
+        <div class="nt__preview">
+          <p class="nt-pv__title">هكذا ستصلنا رسالتك</p>
+          <div class="nt-chat" aria-live="off">
+            <div class="nt-chat__head">
+              <span class="nt-chat__dot"></span> مجموعة لجين التجارية
+            </div>
+            <div class="nt-bubble">
+              <img class="nt-bubble__img" alt="" hidden />
+              <p>
+                السلام عليكم، لدي ملاحظة بخصوص إحدى حاويات مجموعة لجين التجارية:
+              </p>
+              <p>
+                <b>الفرع:</b>
+                <span data-pv="branch" class="is-empty">لم يُحدد بعد</span>
+              </p>
+              <p data-pv-row="location" hidden>
+                <b>الموقع:</b> <span data-pv="location"></span>
+              </p>
+              <p>
+                <b>الملاحظة:</b>
+                <span data-pv="note" class="is-empty">اكتب ملاحظتك…</span>
+              </p>
+              <small>الآن ✓✓</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- استفسارات التعاقد التجاري -->
+    <section
+      id="inquiries"
+      class="section inquiry-section"
+      aria-labelledby="inquiry-title"
+    >
+      <div class="inquiry-heading">
+        <span class="inquiry-eyebrow">COMMERCIAL CONTRACT INQUIRY</span>
+        <h2 id="inquiry-title">
+          هل تريد إبرام عقد نفايات تجاري مع مجموعة لجين التجارية؟
+        </h2>
+        <p>
+          أرسل بيانات منشأتك والمرفقات المطلوبة، وسيتواصل معك فريق مجموعة لجين
+          لاستكمال الإجراءات.
+        </p>
+      </div>
+
+      <div class="inquiry-layout">
+        <div class="inquiry-side">
+          <div class="inquiry-side__icon" aria-hidden="true">✦</div>
+          <h3>ابدأ طلبك في خطوات بسيطة</h3>
+          <p>
+            كلما كانت البيانات والصور أوضح، ساعدنا ذلك على مراجعة طلبك وتوجيهه
+            للفريق المختص بشكل أسرع.
+          </p>
+          <ul>
+            <li>حدد موقع المنشأة بدقة.</li>
+            <li>أرفق صورة واضحة من السجل التجاري.</li>
+            <li>أرفق صورة واجهة المحل من الخارج.</li>
+            <li>اكتب النشاط والمساحة التقريبية.</li>
+          </ul>
+          <small
+            >لن يتم إرسال الطلب إلا بعد ضغطك على زر الإرسال ومراجعة شاشة
+            المشاركة.</small
+          >
+        </div>
+
+        <form class="inquiry-form" id="inquiry-form" novalidate>
+          <div class="inquiry-form__top">
+            <span>بيانات المنشأة</span>
+            <span class="inquiry-form__secure">إرسال بموافقتك</span>
+          </div>
+
+          <div class="inquiry-field inquiry-field--wide">
+            <label for="iq-location">الموقع / رابط الموقع الجغرافي</label>
+            <div class="inquiry-location">
+              <input
+                id="iq-location"
+                name="location"
+                type="text"
+                placeholder="الصق رابط خرائط Google أو اكتب العنوان"
+                required
+              />
+              <button type="button" id="iq-geo" class="inquiry-location__btn">
+                تحديد موقعي
+              </button>
+            </div>
+            <small id="iq-geo-status" role="status"></small>
+          </div>
+
+          <div class="inquiry-field">
+            <label for="iq-activity">نوع النشاط</label>
+            <input
+              id="iq-activity"
+              name="activity"
+              type="text"
+              placeholder="مثال: مطعم، متجر، مستودع"
+              required
+            />
+          </div>
+
+          <div class="inquiry-field">
+            <label for="iq-area">مساحة المكان (م²)</label>
+            <input
+              id="iq-area"
+              name="area"
+              type="number"
+              min="1"
+              step="1"
+              placeholder="مثال: 250"
+              required
+            />
+          </div>
+
+          <div class="inquiry-field inquiry-field--wide">
+            <label for="iq-reg-photo">صورة السجل التجاري</label>
+            <input
+              class="inquiry-file"
+              id="iq-reg-photo"
+              type="file"
+              accept="image/*,application/pdf"
+              required
+            />
+            <small
+              >صورة واضحة أو ملف PDF. لا ترفع مستندًا لا ترغب في مشاركته مع
+              الشركة.</small
+            >
+            <span class="inquiry-file-name" id="iq-reg-name"
+              >لم يتم اختيار ملف</span
+            >
+          </div>
+
+          <div class="inquiry-field inquiry-field--wide">
+            <label for="iq-shop-photo">صورة المحل من الخارج</label>
+            <input
+              class="inquiry-file"
+              id="iq-shop-photo"
+              type="file"
+              accept="image/*"
+              required
+            />
+            <small>يفضل أن تظهر واجهة المحل واللوحة التجارية بوضوح.</small>
+            <span class="inquiry-file-name" id="iq-shop-name"
+              >لم يتم اختيار ملف</span
+            >
+          </div>
+
+          <p class="inquiry-error" id="iq-error" role="alert"></p>
+
+          <button class="inquiry-submit" type="submit">
+            <span aria-hidden="true">➤</span>
+            مراجعة البيانات ومتابعة الإرسال عبر واتساب
+          </button>
+
+          <p class="inquiry-privacy" id="iq-status" role="status">
+            عند دعم جهازك لمشاركة الملفات، ستتمكن من اختيار واتساب وإرفاق
+            الصورتين مع الرسالة.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- CLIENTS SECTION -->
+    <section id="clients" class="section clients-section">
+      <div class="clients-heading">
+        <span class="clients-eyebrow">شراكات نعتز بها</span>
+
+        <h2>عملاؤنا شركاء نجاحنا</h2>
+
+        <p>
+          نفخر بثقتهم في مختلف القطاعات، ونعتز بشراكاتنا التي تمثل أساس نجاحنا
+          واستمرارنا.
+        </p>
+      </div>
+
+      <div class="clients-grid">
+        <div class="client-card">
+          <i class="fa-solid fa-building"></i>
+          <span>شركة الخرسانة</span>
+        </div>
+
+        <div class="client-card">
+          <i class="fa-solid fa-road"></i>
+          <span>شركة فارس الطرق</span>
+        </div>
+
+        <div class="client-card">
+          <i class="fa-solid fa-industry"></i>
+          <span>شركة الزامل</span>
+        </div>
+
+        <div class="client-card">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>الحرس الوطني</span>
+        </div>
+
+        <div class="client-card">
+          <i class="fa-solid fa-gas-pump"></i>
+          <span>بتروومين</span>
+        </div>
+
+        <div class="client-card">
+          <i class="fa-solid fa-prescription-bottle-medical"></i>
+          <span>صيدليات غاية</span>
+        </div>
+
+        <div class="client-card">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <span>جامعة أم القرى</span>
+        </div>
+
+        <div class="client-card">
+          <i class="fa-solid fa-burger"></i>
+          <span>مؤسسة ريتا الشهية</span>
+        </div>
+
+        <div class="client-card">
+          <i class="fa-solid fa-drumstick-bite"></i>
+          <span>كنتاكي</span>
+        </div>
+
+        <div class="client-card">
+          <i class="fa-solid fa-utensils"></i>
+          <span>الطازج</span>
+        </div>
+
+        <div class="client-card">
+          <i class="fa-solid fa-utensils"></i>
+          <span>البيك</span>
+        </div>
+
+        <div class="client-card">
+          <i class="fa-solid fa-store"></i>
+          <span>شركة فاين فير</span>
+        </div>
+
+        <div class="client-card">
+          <i class="fa-solid fa-bowl-food"></i>
+          <span>مطاعم الوردة الخضراء</span>
+        </div>
+
+        <div class="client-card">
+          <i class="fa-solid fa-mug-hot"></i>
+          <span>عنوان القهوة</span>
+        </div>
+
+        <div class="client-card">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span>أسواق جِدلان</span>
+        </div>
+      </div>
+
+      <div class="clients-footer">
+        <span class="clients-footer-icon">✦</span>
+
+        <div>
+          <strong>ثقتكم هي أساس نجاحنا</strong>
+          <p>شراكات طويلة الأمد · خدمات بجودة عالية</p>
+        </div>
+
+        <span class="clients-footer-icon">✦</span>
+      </div>
+    </section>
+    <!-- END CLIENTS SECTION -->
+
+    <!-- =========================================
+     CUSTOMER REVIEWS SECTION
+========================================= -->
+
+    <section id="reviews" class="reviews-section" dir="rtl">
+      <div class="reviews-container">
+        <!-- Heading -->
+        <div class="reviews-heading">
+          <span class="reviews-eyebrow">CUSTOMER REVIEWS</span>
+
+          <h2>ثقة عملائنا هي نجاحنا</h2>
+
+          <p>
+            نسعد بمعرفة تجربتك مع مجموعة لجين، رأيك يساعدنا على تقديم خدمة أفضل.
+          </p>
+        </div>
+
+        <!-- Overview -->
+        <div class="reviews-overview">
+          <div class="reviews-score">
+            <strong id="reviews-average">—</strong>
+
+            <div id="reviews-average-stars" class="reviews-stars">☆☆☆☆☆</div>
+
+            <span id="reviews-total">0 تقييم</span>
+          </div>
+
+          <div class="reviews-overview-text">
+            <h3>تجربتك تهمّنا</h3>
+
+            <p>
+              نحرص على جودة حاويات النظافة، وسرعة الاستجابة، والالتزام بالخدمة.
+            </p>
+
+            <span>كل تقييم يساعدنا على التطور.</span>
+          </div>
+        </div>
+
+        <!-- Reviews Layout -->
+        <div class="reviews-layout">
+          <!-- Review Form -->
+          <div class="review-form-card">
+            <div class="review-card-heading">
+              <span class="review-icon">✦</span>
+              <h3>شاركنا تجربتك</h3>
+              <p>نقدّر وقتك ورأيك في خدماتنا.</p>
+            </div>
+
+            <form id="review-form">
+              <div class="review-field">
+                <label for="review-name">الاسم</label>
+
+                <input
+                  type="text"
+                  id="review-name"
+                  maxlength="60"
+                  placeholder="اسمك (اختياري)"
+                />
+              </div>
+
+              <div class="review-field">
+                <label for="review-service">نوع الخدمة</label>
+
+                <select id="review-service" required>
+                  <option value="">اختر الخدمة</option>
+                  <option value="حاويات النظافة">حاويات النظافة</option>
+                  <option value="حاويات الهدم والدمار">
+                    حاويات الهدم والدمار
+                  </option>
+                  <option value="خدمة العملاء">خدمة العملاء</option>
+                  <option value="سرعة الاستجابة">سرعة الاستجابة</option>
+                  <option value="الالتزام بالخدمة">الالتزام بالخدمة</option>
+                </select>
+              </div>
+
+              <div class="review-field">
+                <label>تقييمك للخدمة</label>
+
+                <div
+                  class="review-rating"
+                  id="review-rating"
+                  role="radiogroup"
+                  aria-label="تقييم الخدمة من نجمة إلى خمس نجوم"
+                >
+                  <button type="button" data-rating="1" aria-label="نجمة واحدة">
+                    ★
+                  </button>
+                  <button type="button" data-rating="2" aria-label="نجمتان">
+                    ★
+                  </button>
+                  <button type="button" data-rating="3" aria-label="ثلاث نجوم">
+                    ★
+                  </button>
+                  <button type="button" data-rating="4" aria-label="أربع نجوم">
+                    ★
+                  </button>
+                  <button type="button" data-rating="5" aria-label="خمس نجوم">
+                    ★
+                  </button>
+                </div>
+
+                <input type="hidden" id="review-rating-value" />
+
+                <small id="rating-hint">اضغط على النجوم لتحديد تقييمك</small>
+              </div>
+
+              <div class="review-field">
+                <label for="review-comment">اكتب تجربتك معنا</label>
+
+                <textarea
+                  id="review-comment"
+                  rows="4"
+                  maxlength="600"
+                  required
+                  placeholder="يسعدنا معرفة رأيك في الخدمة..."
+                ></textarea>
+              </div>
+
+              <button type="submit" id="review-submit">
+                إرسال التقييم
+                <span>←</span>
+              </button>
+
+              <p id="review-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <!-- Reviews List -->
+          <div class="reviews-list-card">
+            <div class="reviews-list-heading">
+              <div>
+                <span class="reviews-eyebrow">TESTIMONIALS</span>
+                <h3>ماذا يقول عملاؤنا؟</h3>
+              </div>
+
+              <span class="reviews-list-badge">آراء العملاء</span>
+            </div>
+
+            <div id="reviews-list">
+              <!-- التقييمات تظهر هنا تلقائياً -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12) التذييل -->
+    <footer class="site-footer">
+      <div class="site-footer__top">
+        <a
+          class="site-footer__brand"
+          href="#top"
+          aria-label="مجموعة لجين التجارية، العودة للأعلى"
+        >
+          <img
+            src="assets/img/logo.png"
+            alt="مجموعة لجين التجارية – Lujeen Commercial Group"
+            width="451"
+            height="118"
+          />
+        </a>
+        <p class="site-footer__tagline">
+          شريكك المعتمد من البلدية في حاويات النظافة والهدم، من جدة إلى مختلف
+          مناطق المملكة.
+        </p>
+        <div class="site-footer__cta">
+          <a
+            class="btn btn--primary"
+            href="https://wa.me/966515111111"
+            target="_blank"
+            rel="noopener"
+            >تواصل عبر واتساب</a
+          >
+          <a class="btn btn--light" href="tel:+966126051111">اتصل بنا</a>
+        </div>
+      </div>
+
+      <div class="site-footer__grid">
+        <nav aria-label="روابط سريعة">
+          <h3>روابط سريعة</h3>
+          <ul>
+            <li><a href="#about">من نحن</a></li>
+            <li><a href="#services">خدماتنا</a></li>
+            <li><a href="#branches">فروعنا</a></li>
+            <li><a href="#prices">الأسعار</a></li>
+            <li><a href="#request">كيف تتعاقد</a></li>
+            <li><a href="#notes">الملاحظات</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h3>تواصل معنا</h3>
+          <ul class="contact-list">
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"
+                /></svg
+              ><span
+                ><small>هاتف</small
+                ><a href="tel:+966126051111" dir="ltr">012 605 1111</a></span
+              >
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg
+              ><span
+                ><small>جوال / واتساب</small
+                ><a
+                  href="https://wa.me/966515111111"
+                  target="_blank"
+                  rel="noopener"
+                  dir="ltr"
+                  >051 511 1111</a
+                ></span
+              >
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-10 6L2 7" /></svg
+              ><span
+                ><small>البريد الإلكتروني</small
+                ><a href="mailto:Lujeengroup@hotmail.com" dir="ltr"
+                  >Lujeengroup@hotmail.com</a
+                ></span
+              >
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                /></svg
+              ><span
+                ><small>فيسبوك</small
+                ><a
+                  href="https://www.facebook.com/profile.php?id=61554947463519"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >صفحة مجموعة لجين التجارية</a
+                ></span
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>العنوان</h3>
+          <ul class="contact-list">
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" /></svg
+              ><span
+                ><small>المقر الرئيسي</small>المملكة العربية السعودية، جدة، حي
+                الشاطئ</span
+              >
+            </li>
+          </ul>
+          <p class="site-footer__en" lang="en" dir="ltr">
+            Kingdom of Saudi Arabia, Jeddah, Al Shati District
+          </p>
+          <a
+            class="site-footer__map"
+            href="https://www.google.com/maps/search/?api=1&amp;query=%D8%AD%D9%8A+%D8%A7%D9%84%D8%B4%D8%A7%D8%B7%D8%A6+%D8%AC%D8%AF%D8%A9"
+            target="_blank"
+            rel="noopener"
+            >حي الشاطئ على الخريطة ↗</a
+          >
+        </div>
+
+        <div>
+          <h3>بيانات المنشأة</h3>
+          <dl class="company-ids">
+            <div>
+              <dt>السجل التجاري</dt>
+              <dd dir="ltr">4031030618</dd>
+            </div>
+            <div>
+              <dt>الرقم الضريبي</dt>
+              <dd dir="ltr">300214979800003</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>
+          © مجموعة لجين التجارية – Lujeen Commercial Group. جميع الحقوق محفوظة.
+          <br />
+          Designed &amp; Developed by Omar Ellethy
+        </p>
+
+        <a href="#top">العودة للأعلى ↑</a>
+      </div>
+    </footer>
+    <script src="script/script.js"></script>
+  </body>
+</html>
