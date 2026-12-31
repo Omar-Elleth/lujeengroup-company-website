@@ -6,6 +6,12 @@ document.documentElement.classList.add("js");
 const WHATSAPP = "966515111111"; // رقم واتساب الشركة
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+const header = document.querySelector(".site-header");
+
+window.addEventListener("scroll", () => {
+  header.classList.toggle("scrolled", window.scrollY > 50);
+});
+
 /* 2) عدّاد الأرقام: يعدّ مرة واحدة لما القسم يظهر */
 (function counters() {
   const nums = document.querySelectorAll(".stat__num[data-count]");
